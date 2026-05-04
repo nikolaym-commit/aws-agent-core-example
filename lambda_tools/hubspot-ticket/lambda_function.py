@@ -6,6 +6,7 @@
 # Invoked by AgentCore Gateway with the inline tool schema declared in
 # layers/ai/agentcore.tf — fields: summary, session_id, priority.
 
+
 import json
 import os
 import urllib.error
