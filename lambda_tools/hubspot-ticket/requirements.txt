@@ -1,0 +1,2 @@
+# stdlib only — urllib is sufficient for the HubSpot REST call.
+# Add hubspot-api-client here if you prefer the official SDK.
